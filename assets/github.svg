@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="40" viewBox="0 0 74 23" shape-rendering="crispEdges">
+  <title>GitHub</title>
+  <path fill="#1263ab" d="M0 4h74v15h-2v2h-2v2H0z"/>
+  <path fill="#04edee" d="M0 4h2V2h2V0h70v17h-2v2h-2v2H0z"/>
+  <path fill="#090d2b" d="M1 5h2V3h2V1h68v15h-2v2h-2v2H1z"/>
+  <path fill="#04edee" d="M7 5h2v1h1v1h5V6h1V5h2v4h1v3h-1v1h-2v1h-1v3h-5v-2H7v-1H6v-1H5v-1h2v1h1v1h2v-1H8v-1H7v-1H6V9h1z"/>
+  <path fill="#090d2b" d="M9 9h2v2H9zm5 0h2v2h-2z"/>
+  <!-- GITHUB -->
+  <g fill="#e3fdf9" fill-rule="evenodd" transform="translate(24 7)">
+    <path d="M1 0h4v1H1v5h3V4H2V3h3v4H1V6H0V1h1z"/>
+    <path d="M6 0h3v1H8v5h1v1H6V6h1V1H6z"/>
+    <path d="M10 0h5v1h-2v6h-1V1h-2z"/>
+    <path d="M16 0h1v3h3V0h1v7h-1V4h-3v3h-1z"/>
+    <path d="M22 0h1v6h3V0h1v6h-1v1h-3V6h-1z"/>
+    <path d="M28 0h4v1h1v2h-1v1h1v2h-1v1h-4zm1 1v2h3V1zm0 3v2h3V4z"/>
+  </g>
+  <path fill="#04edee" d="M65 7h5v5h-1V9h-1v1h-1v1h-1v1h-1v1h-1v-1h1v-1h1v-1h1V9h1V8h-3z"/>
+</svg>
