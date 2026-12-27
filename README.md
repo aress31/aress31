@@ -2,11 +2,11 @@
 
 # <img src="./assets/cat.svg" width="32" alt="" /> Alexandre Teyar
 
-I’m **Vice President, Offensive Security II** at Bank of America and Managing Director of [Aegis Cyber](https://www.aegiscyber.co.uk/). I previously served as **Head of Offensive Operations** at Copper.co.
+I’m the Managing Director of [Aegis Cyber](https://www.aegiscyber.co.uk/) and the creator of [BurpGPT](https://github.com/aress31/burpgpt). I previously served as **Head of Offensive Operations** at Copper.co.
 
 I’ve spent **over a decade** in penetration testing across the public and private sectors. My work spans the **full spectrum of offensive security**. I show clients how their systems could be compromised and what to fix first.
 
-I created [BurpGPT](https://github.com/aress31/burpgpt) and build both open-source and commercial security tools. My public projects have earned **4,000+ GitHub stars**.
+I also build open-source and commercial security tools. My public projects have earned **4,000+ GitHub stars**.
 
 <p>
   <a href="https://www.linkedin.com/in/alexandre-teyar"><img src="./assets/linkedin.svg" width="124" alt="LinkedIn" /></a>
